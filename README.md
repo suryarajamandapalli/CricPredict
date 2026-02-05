@@ -1,1 +1,1 @@
-# CricPredict
+# CricWave
